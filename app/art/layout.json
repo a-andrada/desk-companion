@@ -1,0 +1,79 @@
+{
+  "canvas": 1254,
+  "face": [
+    542,
+    355,
+    170,
+    130
+  ],
+  "poses": {
+    "ceiling": {
+      "at": [
+        627,
+        420
+      ],
+      "angle": 0,
+      "scale": 1
+    },
+    "ceiling-upside-down": {
+      "at": [
+        627,
+        810
+      ],
+      "angle": 3.141592653589793,
+      "scale": 1
+    },
+    "crouch": {
+      "at": [
+        627,
+        610
+      ],
+      "angle": 0,
+      "scale": 1
+    },
+    "dock-left": {
+      "at": [
+        560,
+        420
+      ],
+      "angle": 0,
+      "scale": 1
+    },
+    "dock-right": {
+      "at": [
+        694,
+        420
+      ],
+      "angle": 0,
+      "scale": 1
+    },
+    "sit-edge": {
+      "at": [
+        627,
+        370
+      ],
+      "angle": 0,
+      "scale": 1
+    },
+    "sit-floor": {
+      "at": [
+        627,
+        740
+      ],
+      "angle": 0,
+      "scale": 1
+    },
+    "sleep": {
+      "angle": 0,
+      "scale": 0
+    },
+    "stand": {
+      "at": [
+        627,
+        420
+      ],
+      "angle": 0,
+      "scale": 1
+    }
+  }
+}

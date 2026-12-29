@@ -1,0 +1,18 @@
+# Built program and personal settings
+/Companion.exe
+/settings.json
+/reminders/
+
+# The voice model and its Python (see docs/voice.md)
+/voice/env/
+/voice/model/
+/voice/python/
+/voice/cache/
+__pycache__/
+
+# Your own voice and recordings: publish them only if you have the right to
+/voice/reference.wav
+/voice/adapter/
+/voice-lines/**/*.wav
+/voice-lines/**/*.mp3
+/voice-lines/**/*.ogg

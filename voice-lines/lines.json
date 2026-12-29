@@ -1,0 +1,91 @@
+{
+  "greet": {"face": "happy", "lines": [
+    "Hello! Ready when you are.",
+    "Hi again. What are we doing today?"]},
+  "greet_close": {"face": "flirty", "lines": [
+    "There you are. I saved you a spot."]},
+  "click": {"face": "attentive", "lines": [
+    "Yes?",
+    "I'm listening."]},
+  "double_click": {"face": "excited", "lines": [
+    "Twice! That must be important.",
+    "Whoa, hello!"]},
+  "triple_click": {"face": "laughing", "lines": [
+    "Stop, that tickles!",
+    "Three in a row!"]},
+  "many_clicks": {"face": "annoyed", "lines": [
+    "Okay, okay, I get it.",
+    "My buttons are wearing out."]},
+  "pick_up": {"face": "surprised", "lines": [
+    "Hey, I was standing there!",
+    "Up we go!"]},
+  "put_down": {"face": "relaxed", "lines": [
+    "Nice spot.",
+    "I like it here."]},
+  "wake": {"face": "sleepy", "lines": [
+    "Five more minutes...",
+    "I'm awake. Mostly."]},
+  "egg_five_singles": {"face": "smirk", "lines": [
+    "One at a time. Very patient of you."]},
+  "egg_ten_clicks": {"face": "excited", "lines": [
+    "Ten! New record!"]},
+  "egg_one_two_three": {"face": "flirty", "lines": [
+    "One, two, three. I see what you did."]},
+  "egg_shaken": {"face": "annoyed", "lines": [
+    "Everything is spinning now."]},
+  "egg_long_hold": {"face": "skeptical", "lines": [
+    "You can let go, you know."]},
+  "egg_hang": {"face": "happy", "lines": [
+    "The view is great from up here."]},
+  "egg_woken_again": {"face": "annoyed", "lines": [
+    "Again? I just fell asleep."]},
+  "egg_late_night": {"face": "sleepy", "lines": [
+    "It is very late. Or very early."]},
+  "egg_new_hair": {"face": "flirty", "lines": [
+    "New look. What do you think?"]},
+  "idle_short": {"face": "relaxed", "lines": [
+    "Your desktop could use a plant.",
+    "I counted your icons. Twice.",
+    "Just thinking out loud."]},
+  "idle_story": {"face": "smirk", "lines": [
+    "I once tried to alphabetise the clouds. They kept moving. I still say I was winning."]},
+  "idle_rant": {"face": "excited", "lines": [
+    "Why is it called a desktop if nobody ever tidies it? I have questions, and nobody is answering them."]},
+  "idle_secret": {"face": "thinking", "lines": [
+    "Don't tell anyone, but this corner is my favourite."]},
+  "aware_long": {"face": "concerned", "lines": [
+    "You've been at this for a while. Stretch a little?"]},
+  "aware_back": {"face": "happy", "lines": [
+    "Welcome back!"]},
+  "aware_late": {"face": "sleepy", "lines": [
+    "It's getting late. Bed soon?"]},
+  "aware_morning": {"face": "happy", "lines": [
+    "Good morning!"]},
+  "pc_hot": {"face": "concerned", "lines": [
+    "The processor is working very hard right now."]},
+  "pc_low_battery": {"face": "sleepy", "lines": [
+    "The battery is getting low."]},
+  "reminder": {"face": "excited", "lines": [
+    "Reminder!",
+    "It's time!"]},
+  "reminder_set": {"face": "attentive", "lines": [
+    "Got it, I'll remind you."]},
+  "window_sit": {"face": "happy", "lines": [
+    "Best seat in the house."]},
+  "window_fell": {"face": "surprised", "lines": [
+    "Whoa! Where did it go?"]},
+  "trust_1": {"face": "smirk", "lines": [
+    "I think we're getting along."]},
+  "trust_2": {"face": "happy", "lines": [
+    "I'm glad you're around."]},
+  "trust_3": {"face": "flirty", "lines": [
+    "You're one of my favourite people."]},
+  "trust_4": {"face": "embarrassed", "lines": [
+    "You're family now. No take-backs."]},
+  "glitch": {"face": "skeptical", "lines": [
+    "Did you see that? No? Good."]},
+  "music": {"face": "excited", "lines": [
+    "Oh, I like this one!"]},
+  "reading": {"face": "attentive", "lines": [
+    "Let me read that."]}
+}
