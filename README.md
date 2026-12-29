@@ -55,3 +55,8 @@ Selected text is read only when you press the shortcut.
 Only use pictures and voices you made or are allowed to use, and do not clone a real
 person's voice without their consent. The `.gitignore` keeps your voice files out of the
 repository; your pictures in `app/art/` are **not** ignored, so think before you push a fork.
+
+## Licence
+
+[MIT](LICENSE): use and change it as you like, and keep the copyright notice. This covers the
+code and the Bolt artwork. The voice model that `voice/install.ps1` downloads has its own terms.
